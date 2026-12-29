@@ -1,0 +1,126 @@
+# Settings for the keymap diagram: https://github.com/caksoylar/keymap-drawer/blob/main/CONFIGURATION.md
+draw_config:
+  dark_mode: auto # follow the viewer's light/dark setting
+  footer_text: Drawn with <a href="https://github.com/caksoylar/keymap-drawer">keymap-drawer</a>
+
+parse_config:
+  modifier_fn_map:
+    left_ctrl: ⌃
+    right_ctrl: ⌃
+    left_shift: ⇧
+    right_shift: ⇧
+    left_alt: ⌥
+    right_alt: ⌥
+    left_gui: ⌘
+    right_gui: ⌘
+    keycode_combiner: "{mods}{key}"
+    mod_combiner: "{mod_1}{mod_2}"
+  # Setting this replaces the built-in map, so the default symbols are repeated here.
+  zmk_keycode_map:
+    EXCLAMATION: '!'
+    EXCL: '!'
+    AT_SIGN: '@'
+    AT: '@'
+    HASH: '#'
+    POUND: '#'
+    DOLLAR: '$'
+    DLLR: '$'
+    PERCENT: '%'
+    PRCNT: '%'
+    CARET: '^'
+    AMPERSAND: '&'
+    AMPS: '&'
+    ASTERISK: '*'
+    ASTRK: '*'
+    STAR: '*'
+    LEFT_PARENTHESIS: '('
+    LPAR: '('
+    RIGHT_PARENTHESIS: ')'
+    RPAR: ')'
+    EQUAL: '='
+    PLUS: '+'
+    MINUS: '-'
+    UNDERSCORE: '_'
+    UNDER: '_'
+    SLASH: '/'
+    FSLH: '/'
+    QUESTION: '?'
+    QMARK: '?'
+    BACKSLASH: '\'
+    BSLH: '\'
+    PIPE: '|'
+    NON_US_BACKSLASH: '\'
+    PIPE2: '|'
+    NON_US_BSLH: '|'
+    SEMICOLON: ';'
+    SEMI: ';'
+    COLON: ':'
+    SINGLE_QUOTE: ''''
+    SQT: ''''
+    APOSTROPHE: ''''
+    APOS: ''''
+    DOUBLE_QUOTES: '"'
+    DQT: '"'
+    COMMA: ','
+    LESS_THAN: '<'
+    LT: '<'
+    PERIOD: '.'
+    DOT: '.'
+    GREATER_THAN: '>'
+    GT: '>'
+    LEFT_BRACKET: '['
+    LBKT: '['
+    LEFT_BRACE: '{'
+    LBRC: '{'
+    RIGHT_BRACKET: ']'
+    RBKT: ']'
+    RIGHT_BRACE: '}'
+    RBRC: '}'
+    GRAVE: '`'
+    TILDE: '~'
+    NON_US_HASH: '#'
+    NUHS: '#'
+    TILDE2: '~'
+    # Custom labels
+    LEFT_SHIFT: ⇧
+    RIGHT_SHIFT: ⇧
+    LEFT_CONTROL: ⌃
+    RIGHT_CONTROL: ⌃
+    LEFT_ALT: ⌥
+    RIGHT_ALT: ⌥
+    LEFT_COMMAND: ⌘
+    RIGHT_COMMAND: ⌘
+    LEFT: ←
+    DOWN_ARROW: ↓
+    UP_ARROW: ↑
+    RIGHT: →
+    PAGE_UP: PgUp
+    PAGE_DOWN: PgDn
+    BACKSPACE: Bspc
+    ESCAPE: Esc
+    ENTER: Enter
+    SPACE: Space
+    TAB: Tab
+    HOME: Home
+    END: End
+    C_MUTE: Mute
+    C_VOLUME_DOWN: Vol-
+    C_VOLUME_UP: Vol+
+    C_PREV: Prev
+    C_PP: Play
+    C_NEXT: Next
+  raw_binding_map:
+    "&mkp LCLK": L Click
+    "&mkp RCLK": R Click
+    "&mkp MCLK": M Click
+    "&caps_word": Caps Word
+    "&studio_unlock": Studio
+    "&soft_off": "Off"
+    "&sys_reset": Reset
+    "&bootloader": Boot
+    "&bt BT_CLR": BT Clear
+    "&bt BT_CLR_ALL": BT Clear All
+    "&out OUT_USB": USB
+    "&out OUT_BLE": BLE
+  zmk_combos:
+    combo_caps_word: { align: bottom, offset: 0.4 } # keep the line clear of the thumb labels

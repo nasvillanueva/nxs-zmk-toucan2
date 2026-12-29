@@ -1,0 +1,28 @@
+name: Draw keymap
+
+# Redraws keymap-drawer/toucan.svg (shown in the README) on every push, alongside
+# the firmware build, and commits it only when the drawing has changed.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["**"]
+
+concurrency:
+  group: draw-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    # Pinned because this workflow can write to the repo.
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@2877f9235aedeb49a8affe79b002ccaf92c4dde2
+    permissions:
+      contents: write # commit the drawing
+    with:
+      install_version: "0.23.0"
+      keymap_patterns: "config/*.keymap"
+      json_path: "config"
+      config_path: "keymap_drawer.config.yaml"
+      output_folder: "keymap-drawer"
+      west_config_path: "" # the keymap needs no headers from west modules
+      commit_message: "Update keymap drawing"
+      fail_on_error: true
